@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const n=document.getElementById("mobile-menu-button"),e=document.getElementById("mobile-menu");n&&e&&n.addEventListener("click",()=>{e.classList.toggle("hidden")});const t=e.getElementsByTagName("a");for(let d of t)d.addEventListener("click",()=>{e.classList.contains("hidden")||e.classList.add("hidden")})});
